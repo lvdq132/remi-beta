@@ -110,6 +110,28 @@
   details[open] summary::after{content:"–"}
   details p{margin:10px 0 0;color:var(--ink2)}
 
+  /* Android waitlist (answers go to a Google Form) */
+  .droid{font-size:15px;color:var(--ink2);margin:6px 0 0}
+  .droid-cta{display:none}
+  .is-android .hero .cta[data-track="hero"],.is-android .hero .fine,.is-android .hero .droid,.is-android .qr{display:none}
+  .is-android .droid-cta{display:inline-flex}
+  .wl{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:36px;display:grid;
+      grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+  .wl h2{margin-bottom:8px}
+  .wl .sub{margin:0}
+  .wl form{display:grid;gap:12px}
+  .wl label{font-size:14px;font-weight:700}
+  .wl label span{font-weight:400;color:var(--ink2)}
+  .wl input{display:block;width:100%;margin-top:6px;font:inherit;color:var(--ink);background:var(--paper);
+      border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .wl input:focus{outline:2px solid var(--pink);outline-offset:1px;background:#fff}
+  .wl button.cta{border:0;cursor:pointer;font-family:inherit;justify-content:center;margin-top:4px}
+  .wl button.cta:disabled{opacity:.6;cursor:default;transform:none}
+  .wl .msg{margin:0;font-size:15px;color:var(--ink2);min-height:1.5em}
+  .wl .done{display:none;font-size:18px;font-weight:700}
+  .wl.sent form{display:none}
+  .wl.sent .done{display:block}
+
   .final{text-align:center;padding:64px 0 40px}
   .final h2{margin-bottom:22px}
   footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--ink2);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
@@ -123,6 +145,7 @@
     .feat{max-height:520px}
     .steps{grid-template-columns:1fr}
     .night{grid-template-columns:1fr;padding:30px 24px}
+    .wl{grid-template-columns:1fr;padding:28px 22px;gap:22px}
   }
   @media (max-width:420px){
     .chip{font-size:13px;padding:9px 12px 9px 9px;border-radius:15px}
@@ -150,6 +173,8 @@
         Join the beta on iPhone
       </a>
       <p class="fine">Free · Needs iOS 26 or later · Takes about a minute</p>
+      <p class="droid">On Android? <a href="#android">Join the waitlist</a></p>
+      <a class="cta droid-cta" href="#android">Join the Android waitlist</a>
       <div class="qr">
         <svg viewBox="0 0 33 33" role="img" aria-label="QR code that opens the Remi beta on TestFlight" xmlns="http://www.w3.org/2000/svg" class="segno"><path class="qrline" stroke="#2b0d35" d="M2 2.5h7m1 0h1m3 0h2m2 0h5m1 0h7m-29 1h1m5 0h1m1 0h1m3 0h1m3 0h3m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h5m2 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m3 0h1m3 0h1m3 0h2m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h3m1 0h1m2 0h2m1 0h1m-21 1h1m1 0h2m1 0h3m5 0h3m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m-29 1h1m1 0h2m3 0h1m1 0h1m1 0h2m3 0h9m3 0h1m-28 1h6m1 0h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m-28 1h3m2 0h1m1 0h1m2 0h2m1 0h3m3 0h1m3 0h1m4 0h1m-27 1h1m1 0h5m3 0h1m1 0h1m2 0h1m5 0h1m1 0h2m-27 1h2m1 0h3m1 0h1m1 0h3m1 0h3m1 0h1m1 0h1m2 0h1m3 0h3m-27 1h1m2 0h2m1 0h4m4 0h2m1 0h1m1 0h1m1 0h2m1 0h3m-26 1h1m4 0h2m1 0h2m3 0h1m2 0h3m2 0h1m2 0h1m-28 1h3m1 0h1m1 0h1m1 0h4m3 0h1m2 0h4m2 0h2m1 0h1m-26 1h2m1 0h1m1 0h5m3 0h1m1 0h1m5 0h1m1 0h3m-28 1h1m3 0h5m1 0h1m1 0h1m1 0h4m3 0h4m1 0h1m-25 1h2m3 0h1m4 0h1m4 0h2m2 0h1m4 0h1m-26 1h1m1 0h2m1 0h2m1 0h2m2 0h14m-19 1h1m3 0h1m1 0h1m1 0h5m3 0h5m-29 1h7m1 0h5m3 0h5m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h1m2 0h3m1 0h1m2 0h1m1 0h1m3 0h2m-26 1h1m1 0h3m1 0h1m10 0h2m1 0h5m1 0h3m-29 1h1m1 0h3m1 0h1m1 0h1m5 0h3m3 0h2m1 0h3m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m1 0h5m2 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m2 0h1m3 0h2m5 0h1m3 0h2m1 0h1m-28 1h7m1 0h1m2 0h1m2 0h2m2 0h5m2 0h1m1 0h1"/></svg>
         <div><b>On a computer?</b><span>Scan this with your iPhone camera to join.</span></div>
@@ -217,6 +242,26 @@
   </div>
 </section>
 
+<section id="android">
+  <div class="wrap">
+    <div class="wl">
+      <div>
+        <h2>On Android?</h2>
+        <p class="sub">Remi is iPhone-only for now. Leave your email and you'll get one message when it's on Android. Nothing else.</p>
+      </div>
+      <div>
+        <form id="wl-form" novalidate>
+          <label>Email<input type="email" name="email" autocomplete="email" inputmode="email" required placeholder="you@example.com"></label>
+          <label>What do you do for work? <span>(optional)</span><input type="text" name="work" autocomplete="organization-title" placeholder="Uber driver, hairstylist, designer…"></label>
+          <button class="cta" type="submit">Join the Android waitlist</button>
+          <p class="msg" role="status" aria-live="polite"></p>
+        </form>
+        <p class="done" tabindex="-1">You're on the list. We'll email you once, when Remi is on Android.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2>Questions</h2>
@@ -224,7 +269,7 @@
     <details><summary>Is the beta free?</summary><p>Yes. Everything in Remi Pro is free while you test: TestFlight purchases are never charged. After launch, Remi Pro is $79.99 a year with a 7-day free trial, or $14.99 a month.</p></details>
     <details><summary>Where does my data go?</summary><p>Your books and receipt photos stay on your iPhone. Remi reads receipts on the device and never asks for your bank login. See the <a href="https://lvdq132.github.io/remi-site/privacy/">privacy policy</a>.</p></details>
     <details><summary>Is this tax advice?</summary><p>No. Remi gives estimates to help you plan and keeps your records tidy. It doesn't file your return and isn't affiliated with the Canada Revenue Agency.</p></details>
-    <details><summary>I have Android. Can I join?</summary><p>Not yet: Remi is iPhone-only for now. Email us and we'll tell you if that changes.</p></details>
+    <details><summary>I have Android. Can I join?</summary><p>Not yet: Remi is iPhone-only for now. <a href="#android">Join the Android waitlist</a> and we'll email you once, when it's ready.</p></details>
     <details><summary>How do I give feedback?</summary><p>Take a screenshot in Remi and tap Share Beta Feedback, or open TestFlight and tap Send Beta Feedback. Email works too. Every message gets read.</p></details>
   </div>
 </section>
@@ -248,7 +293,28 @@
     var ua = navigator.userAgent || "";
     var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
     if (ios) document.documentElement.classList.add("is-ios");
+    if (/Android/i.test(ua)) document.documentElement.classList.add("is-android");
   } catch (e) {}
+
+  // Android waitlist: posts to the "Remi for Android: waitlist" Google Form.
+  (function () {
+    var form = document.getElementById("wl-form");
+    if (!form) return;
+    var box = form.closest(".wl"), msg = form.querySelector(".msg"), btn = form.querySelector("button");
+    var URL_ = "https://docs.google.com/forms/d/e/1FAIpQLSecNQP7adQJ21bZFAvqxEP3JblOxa6mBaOjxL3XfrZG_wQ60Q/formResponse";
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var email = form.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Enter a valid email address."; form.email.focus(); return; }
+      var body = new URLSearchParams();
+      body.append("entry.1870749448", email);
+      body.append("entry.1397136293", form.work.value.trim());
+      btn.disabled = true; msg.textContent = "Adding you…";
+      fetch(URL_, { method: "POST", mode: "no-cors", body: body })
+        .then(function () { box.classList.add("sent"); box.querySelector(".done").focus(); })
+        .catch(function () { btn.disabled = false; msg.innerHTML = 'That didn\'t go through. Try again, or email <a href="mailto:info@visfits.com?subject=Android%20waitlist">info@visfits.com</a>.'; });
+    });
+  })();
 </script>
 </body>
 </html>
